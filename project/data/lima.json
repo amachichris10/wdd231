@@ -85,18 +85,6 @@
             "featured": false
         },
         {
-            "id": "rest-08",
-            "type": "restaurant",
-            "name": "Bar Cordano",
-            "district": "Centro Histórico",
-            "category": "Historic Tavern",
-            "priceRange": "$",
-            "description": "Operating since 1905 right beside the Government Palace, this historic salon preserves old-world Lima charm with classic sandwiches and Chilcanos.",
-            "highlight": "Pan con Butifarra & Pisco Chilcano",
-            "image": "images/bar-cordano.webp",
-            "featured": false
-        },
-        {
             "id": "rest-09",
             "type": "restaurant",
             "name": "Siete Sopas",
@@ -190,18 +178,6 @@
             "description": "Housed in an 18th-century vice-royal mansion surrounded by lush bougainvillea gardens, showcasing 5,000 years of pre-Columbian gold, silver, and ceramics.",
             "highlight": "Don't miss the open-access storage rooms holding over 30,000 ancient vessels",
             "image": "images/museo-larco.webp",
-            "featured": false
-        },
-        {
-            "id": "act-07",
-            "type": "activity",
-            "name": "Surf Lessons at Costa Verde (Playa Makaha)",
-            "district": "Miraflores",
-            "category": "Outdoors & Adventure",
-            "priceRange": "$$",
-            "description": "Catch gentle, consistent Pacific waves at Playa Makaha, one of the most accessible urban surf breaks in South America, with board rentals and instructors on the beach.",
-            "highlight": "Wetsuits are included in rentals—the Humboldt Current keeps the water chilly year-round",
-            "image": "images/surf-costa-verde.webp",
             "featured": false
         },
         {
