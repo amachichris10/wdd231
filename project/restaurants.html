@@ -14,32 +14,50 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles/base.css">
-    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/restaurants.js"></script>
 </head>
 <body>
     <header>
-        <img src="images/icon.svg" alt="icon" height="24" width="24">
-        <span>Lima Uncovered</span>
+        <img src="images/logo.webp" alt="icon" height="50" width="140">
         <button id="ham-btn" class="hamburger" aria-label="menu"></button>
     </header>
     <nav id="nav-bar" class="navigation">
         <ul>
+            <li>
+                <a href="index.html" aria-label="home">Home</a>
+            </li>
             <li class="current">
-                <a href="#" aria-label="home">Home</a>
+                <a href="restaurants.html" aria-label="restaurants">Restaurants</a>
             </li>
             <li>
-                <a href="#" aria-label="chamber project">Chamber Project</a>
+                <a href="activities.html" aria-label="activities">Activities</a>
             </li>
             <li>
-                <a href="#" aria-label="final project">Final Project</a>
+                <a href="plan.html" aria-label="Plan My Trip">Plan My Trip</a>
             </li>
         </ul>
     </nav>
     <main>
         <h1>Restaurants</h1>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloribus quae alias numquam, sit cupiditate inventore?</p>
-        <section id="restaurants"></section>
-        <dialog></dialog>
+        <p>Lima's dining scene blends fresh Pacific seafood, Andean ingredients, and centuries of global influence—from Japanese-Peruvian Nikkei kitchens to traditional criollo taverns. Explore our curated list of must-visit restaurants across Lima's top neighborhoods, filter by district or your saved trip picks, and click any spot to see signature dishes you should not miss.</p>
+        <label class="only-saved-label">
+            Only Saved
+            <input type="checkbox" name="" id="saved-only-filter">
+        </label>
+        <select name="district" id="district-filter">
+            <option value="all">All</option>
+            <option value="Barranco">Barranco</option>
+            <option value="Miraflores">Miraflores</option>
+            <option value="Centro Histórico">Centro Histórico</option>
+            <option value="Cercado de Lima">Cercado de Lima</option>
+            <option value="Pueblo Libre">Pueblo Libre</option>
+            <option value="Surquillo">Surquillo</option>
+            <option value="San Isidro">San Isidro</option>
+            <option value="Lince">Lince</option>
+        </select>
+        <p>Saved count: <span id="saved-restaurants-count"></span></p>
+        <section class="places-grid" id="restaurants-grid"></section>
     </main>
     <footer>
         <div>

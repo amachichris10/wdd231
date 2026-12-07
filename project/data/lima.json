@@ -9,19 +9,7 @@
             "priceRange": "$$$",
             "description": "Gastón Acurio's vibrant daytime-only cevichería serving ultra-fresh catches from the Peruvian coast in a lively, open-air courtyard.",
             "highlight": "Cebiche Clásico & Nigiri Anticuchero",
-            "image": "images/la-mar-cebicheria.webp",
-            "featured": true
-        },
-        {
-            "id": "rest-02",
-            "type": "restaurant",
-            "name": "Isolina Taberna Peruana",
-            "district": "Barranco",
-            "category": "Traditional Criollo",
-            "priceRange": "$$$",
-            "description": "A cozy, nostalgic tavern housed in a 1906 Barranco mansion that revives generous, slow-cooked traditional Lima comfort food meant for sharing.",
-            "highlight": "Lomo Saltado & Seco de Asado de Tira",
-            "image": "images/isolina-taberna.webp",
+            "image": "la-mar-cebicheria.webp",
             "featured": true
         },
         {
@@ -33,7 +21,7 @@
             "priceRange": "$$$$",
             "description": "Internationally acclaimed fine-dining destination led by Chef Mitsuharu Tsumura, blending Japanese culinary precision with Amazonian and Andean ingredients.",
             "highlight": "50-Hour Braised Beef Short Rib (Asado de Tira Nitsuke)",
-            "image": "images/maido-lima.webp",
+            "image": "maido-lima.webp",
             "featured": false
         },
         {
@@ -45,7 +33,7 @@
             "priceRange": "$$$",
             "description": "Warm, bustling dining room celebrating Peru's wood-fired grill traditions, hearty stews, and classic street snacks elevated to perfection.",
             "highlight": "Anticuchos de Corazón & Causa Limeña",
-            "image": "images/panchita-lima.webp",
+            "image": "panchita-lima.webp",
             "featured": false
         },
         {
@@ -57,7 +45,7 @@
             "priceRange": "$$",
             "description": "Artisanal sourdough bakery and casual café famous for naturally leavened breads, organic coffee, and fresh open-faced sandwiches.",
             "highlight": "Avocado & Poached Egg Sourdough Toast",
-            "image": "images/pan-de-la-chola.webp",
+            "image": "el-pan-de-la-chola.webp",
             "featured": false
         },
         {
@@ -69,7 +57,7 @@
             "priceRange": "$$",
             "description": "A beloved, no-frills neighborhood cevichería covered in football memorabilia and vintage posters, known for bold flavors and huge portions.",
             "highlight": "Ceviche Apaltado (with avocado) & Causa de Cangrejo",
-            "image": "images/canta-rana.webp",
+            "image": "canta-rana.webp",
             "featured": false
         },
         {
@@ -81,7 +69,7 @@
             "priceRange": "$$",
             "description": "Modern, family-friendly bistro offering an expansive menu of Peruvian classics, fusion pastas, and show-stopping traditional desserts.",
             "highlight": "Ají de Gallina & Suspiro a la Limeña",
-            "image": "images/tanta-lima.webp",
+            "image": "tanta-lima.webp",
             "featured": false
         },
         {
@@ -93,7 +81,7 @@
             "priceRange": "$",
             "description": "A wildly popular local hotspot serving a different rotating traditional Peruvian soup each day of the week alongside rotisserie chicken.",
             "highlight": "Sopa Criolla & Pollo a la Brasa",
-            "image": "images/siete-sopas.webp",
+            "image": "siete-sopas.webp",
             "featured": false
         },
         {
@@ -105,7 +93,7 @@
             "priceRange": "$",
             "description": "Iconic quick-service sandwich counter near Kennedy Park serving roasted pork sandwiches on crusty French rolls with hand-cut Huayro potato fries.",
             "highlight": "Pan con Chicharrón & Lúcuma Milkshake",
-            "image": "images/la-lucha.webp",
+            "image": "la-lucha.webp",
             "featured": false
         },
         {
@@ -117,7 +105,7 @@
             "priceRange": "Free - $$$",
             "description": "Stroll along six miles of cliffside parks overlooking the Pacific Ocean, passing El Parque del Amor and Faro La Marina, or launch into a tandem paraglide.",
             "highlight": "Visit just before sunset for golden-hour ocean views",
-            "image": "images/malecon-miraflores.webp",
+            "image": "malecon-miraflores.webp",
             "featured": true
         },
         {
@@ -129,7 +117,7 @@
             "priceRange": "Free",
             "description": "Explore Lima's bohemian arts district, cross the wooden Bridge of Sighs, follow the Bajada de Baños walkway to the sea, and admire vibrant murals.",
             "highlight": "Hold your breath while crossing the bridge for the first time to make a wish",
-            "image": "images/puente-suspiros.webp",
+            "image": "puente-suspiros.webp",
             "featured": true
         },
         {
@@ -141,7 +129,7 @@
             "priceRange": "$",
             "description": "Discover Lima's colonial heart surrounded by ornate wooden balconies, the Cathedral, and the underground bone catacombs beneath the Monasterio de San Francisco.",
             "highlight": "Watch the Changing of the Guard at the Government Palace around noon",
-            "image": "images/san-francisco-lima.webp",
+            "image": "san-francisco-lima.webp",
             "featured": false
         },
         {
@@ -153,7 +141,7 @@
             "priceRange": "$",
             "description": "Tour a massive 1,500-year-old adobe and clay pyramid built by the pre-Inca Lima culture, remarkably preserved right in the middle of a modern residential neighborhood.",
             "highlight": "Book an evening guided tour to see the pyramid dramatically illuminated",
-            "image": "images/huaca-pucllana.webp",
+            "image": "huaca-pucllana.webp",
             "featured": false
         },
         {
@@ -165,7 +153,7 @@
             "priceRange": "$",
             "description": "Located in Parque de la Reserva, this Guinness World Record complex features 13 interactive, illuminated fountains synchronized to music and laser projections.",
             "highlight": "Arrive after 7:00 PM for the main light and music show at Fuente de la Fantasía",
-            "image": "images/circuito-magico-agua.webp",
+            "image": "circuito-magico-agua.webp",
             "featured": false
         },
         {
@@ -177,7 +165,7 @@
             "priceRange": "$$",
             "description": "Housed in an 18th-century vice-royal mansion surrounded by lush bougainvillea gardens, showcasing 5,000 years of pre-Columbian gold, silver, and ceramics.",
             "highlight": "Don't miss the open-access storage rooms holding over 30,000 ancient vessels",
-            "image": "images/museo-larco.webp",
+            "image": "museo-larco.webp",
             "featured": false
         },
         {
@@ -189,7 +177,7 @@
             "priceRange": "$",
             "description": "Walk through a bustling traditional market steps from Miraflores to sample exotic Amazonian fruits like chirimoya, lúcuma, and camu camu alongside fresh ceviche stalls.",
             "highlight": "Ask vendors for a taste of granadilla and fresh passionfruit juice",
-            "image": "images/mercado-surquillo.webp",
+            "image": "mercado-surquillo.webp",
             "featured": false
         },
         {
@@ -201,7 +189,7 @@
             "priceRange": "Free",
             "description": "Relax in Miraflores' lively central park famous for its friendly resident cats, street musicians, open-air painters, and surrounding alpaca textile shops.",
             "highlight": "Grab warm picarones (sweet potato donuts) from the park carts in the late afternoon",
-            "image": "images/parque-kennedy.webp",
+            "image": "parque-kennedy.webp",
             "featured": false
         },
         {
@@ -213,7 +201,7 @@
             "priceRange": "$",
             "description": "A sleek contemporary photography center in a restored 19th-century Barranco townhouse featuring iconic fashion portraits and traditional Peruvian festival attire.",
             "highlight": "Check out the Alta Moda room showcasing vibrant traditional Cusco textiles",
-            "image": "images/museo-mate.webp",
+            "image": "museo-mate.webp",
             "featured": false
         }
     ]

@@ -1,5 +1,6 @@
 import { renderPlaces, getSavedIds } from "./cards.js";
 import { openPlaceModal } from "./modal.js";
+import { apiFetch } from "./api.js";
 
 async function initHome() {
     const featuredContainer = document.querySelector("#featured-grid");
@@ -30,3 +31,4 @@ async function initHome() {
 }
 
 initHome();
+apiFetch();

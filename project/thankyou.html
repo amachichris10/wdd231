@@ -15,35 +15,36 @@
         rel="stylesheet">
     <link rel="stylesheet" href="styles/base.css">
     <script src="scripts/main.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
 </head>
 <body>
     <header>
-        <img src="images/icon.svg" alt="icon" height="24" width="24">
-        <span>Lima Uncovered</span>
+        <img src="images/logo.webp" alt="icon" height="50" width="140">
         <button id="ham-btn" class="hamburger" aria-label="menu"></button>
     </header>
     <nav id="nav-bar" class="navigation">
         <ul>
+            <li>
+                <a href="index.html" aria-label="home">Home</a>
+            </li>
+            <li>
+                <a href="restaurants.html" aria-label="restaurants">Restaurants</a>
+            </li>
+            <li>
+                <a href="activities.html" aria-label="activities">Activities</a>
+            </li>
             <li class="current">
-                <a href="#" aria-label="home">Home</a>
-            </li>
-            <li>
-                <a href="#" aria-label="chamber project">Chamber Project</a>
-            </li>
-            <li>
-                <a href="#" aria-label="final project">Final Project</a>
+                <a href="plan.html" aria-label="Plan My Trip">Plan My Trip</a>
             </li>
         </ul>
     </nav>
     <main>
         <h1>Thank you</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente cumque explicabo ab esse reprehenderit delectus similique laboriosam facilis deleniti doloremque inventore itaque consequuntur, eum provident ad dolorum, asperiores eligendi aliquam?</p>
+        <p>Thank you for requesting a custom Lima itinerary! Our local travel team has received your trip preferences and will put together a tailored day-by-day plan filled with restaurants, neighborhoods, and activities matched to your style. Below is a summary of the details you submitted:</p>
         <h2>Summary</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis est veritatis eaque nobis quasi voluptatibus maxime, quisquam quibusdam debitis ipsa cumque ex tenetur facilis? Excepturi aliquid voluptate facere voluptates earum!</p>
-        <a href="#" aria-label="home">Explore Restaurants</a>
-        <a href="#" aria-label="explore restaurants">Explore Restaurants</a>
-        <a href="#" aria-label="activities">Activities</a>
-        <dialog></dialog>
+        <p id="form-information">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis est veritatis eaque nobis quasi voluptatibus maxime, quisquam quibusdam debitis ipsa cumque ex tenetur facilis? Excepturi aliquid voluptate facere voluptates earum!</p>
+        <a class="btn-page" href="restaurants.html" aria-label="explore restaurants">Explore Restaurants</a>
+        <a class="btn-page" href="activities.html" aria-label="activities">Activities</a>
     </main>
     <footer>
         <div>

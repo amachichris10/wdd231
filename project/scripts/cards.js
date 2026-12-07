@@ -34,11 +34,11 @@ function createCardElement(place, { showTypeBadge = false, onOpenModal, onToggle
   article.innerHTML = `
     <div class="card-media">
         <img
-            src="${place.image}"
+            src="images/${place.image}"
             alt="${place.name} in ${place.district}"
             loading="lazy"
-            width="600"
-            height="400"
+            width="300"
+            height="200"
         >
         ${showTypeBadge ? `<span class="badge badge-type">${place.type}</span>` : ""}
         <span class="badge badge-price">${place.priceRange}</span>
@@ -95,4 +95,44 @@ export function renderPlaces(container, places, options = {}) {
         fragment.appendChild(createCardElement(place, options));
     });
     container.appendChild(fragment);
+}
+
+export function syncCardSaveButton(placeId, savedIds = getSavedIds()) {
+    const isSaved = savedIds.includes(placeId);
+    document
+        .querySelectorAll(`.btn-save[data-id="${placeId}"]`)
+        .forEach((btn) => {
+            btn.classList.toggle("is-saved", isSaved);
+            btn.setAttribute("aria-pressed", String(isSaved));
+            btn.textContent = isSaved ? "Saved ✓" : "Save to Trip"
+        });
+}
+
+export function getSavedCountsByType(places, savedIds = getSavedIds()) {
+    const savedSet = new Set(savedIds);
+    return places.reduce(
+        (counts, place) => {
+            if (savedSet.has(place.id)) {
+                if (place.type === "restaurant") counts.restaurants += 1;
+                if (place.type === "activity") counts.activities += 1;
+                counts.total += 1;
+            }
+            return counts;
+        },
+        { restaurants: 0, activities: 0, total: 0 }
+    );
+}
+
+export function createSaveController({
+    getPlaces = () => [],
+    getOnlySaved = () => false,
+    onSavedChange = () => {},
+} = {}) {
+    return (updatedIds = getSavedIds()) => {
+        const counts = getSavedCountsByType(getPlaces(), updatedIds);
+        onSavedChange(counts, updatedIds);
+        if (getOnlySaved()) {
+            onSavedChange(counts, updatedIds, { shouldRefilter: true })
+        }
+    }
 }

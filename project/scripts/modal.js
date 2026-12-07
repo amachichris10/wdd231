@@ -1,4 +1,4 @@
-import { getSavedIds, toggleSavedId } from "./cards.js";
+import { getSavedIds, syncCardSaveButton, toggleSavedId } from "./cards.js";
 
 let modalEl = null;
 let currentPlace = null;
@@ -16,7 +16,7 @@ function ensureModalExists() {
         modalEl.innerHTML = `
             <div class="modal-content">
                 <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
-                <img class="modal-image" src="" alt="" width="600" height="400">
+                <img class="modal-image" src="" alt="" width="300" height="200">
                 <div class="modal-body">
                     <p class="modal-meta"></p>
                     <h2 class="modal-title"></h2>
@@ -45,6 +45,7 @@ function ensureModalExists() {
     saveBtn?.addEventListener('click', () => {
         if (!currentPlace) return;
         const updated = toggleSavedId(currentPlace.id);
+        syncCardSaveButton(currentPlace.id, updated)
         syncSaveButtonState(currentPlace.id, updated);
         if (onSaveCallback) onSaveCallback(updated);
     });
@@ -74,7 +75,7 @@ export function openPlaceModal(place, { onToggleSave } = {}) {
         place.type === "restaurant" ? "Must-Try Dish:" : "Insider Tip:";
 
     const img = dialog.querySelector(".modal-image");
-    img.src = place.image;
+    img.src = `images/${place.image}`;
     img.alt = `${place.name} in ${place.district}`;
 
     dialog.querySelector(".modal-meta").textContent = `${place.district} • ${place.category}`;
