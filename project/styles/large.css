@@ -1,0 +1,30 @@
+@media (min-width: 48rem) {
+    .hamburger {
+        display: none;
+    }
+
+    .navigation,
+    .navigation.show {
+        display: block;
+    }
+
+    .navigation ul {
+        display: flex;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .navigation a {
+        border-bottom: none;
+        padding: 0.85rem 1.35rem;
+    }
+
+    .hero>div {
+        padding: 3rem 2rem;
+    }
+
+    form {
+        max-width: 30rem;
+        margin: 0 auto;
+    }
+}
